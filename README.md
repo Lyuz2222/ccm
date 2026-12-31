@@ -72,6 +72,7 @@ cargo test
 
 ```text
 ccm/
+├── .gitignore
 ├── Cargo.toml
 ├── Cargo.lock
 ├── LICENSE
